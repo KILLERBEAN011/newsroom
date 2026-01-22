@@ -1,0 +1,66 @@
+h1 {
+    text-align: center;
+}
+.fourth {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+.fifth {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+.sixth {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+    
+}
+.seventh {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+.eight {
+    color: black;
+    font-size: 30px;
+    font-weight: bolder;
+}
+.ninth {
+    color: black;
+    font-size: 20px;
+    
+}
+.tenth {
+    color: black;
+    font-size: 20px;
+    
+}
+#first {
+    color: black;
+    font-size: 30px;
+    font-weight: bolder;
+}
+.box1 {
+    width: 200px;
+    height: 200px;
+    background-color:antiquewhite;
+    border-radius: 20%;
+}
+.box2 {
+    width: 200px;
+    height: 200px;
+    background-color:antiquewhite;
+    border-radius: 20%;
+}
+.box3 {
+    width: 200px;
+    height: 200px;
+    background-color:antiquewhite;
+    border-radius: 20%;
+}
+.mother-box {
+    display: flex;
+    justify-content: space-evenly;
+}
